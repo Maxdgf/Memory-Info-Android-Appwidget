@@ -10,6 +10,8 @@ A simple widget built using **Jetpack Glance** that displays information about *
 * 📱 **UI**
     * Jetpack Glance
     * Jetpack Compose
+* 🔧 **Testing**
+    * Glance testing
 
 ## What does appwidget display? 🖥️
 * 📱 Device data
