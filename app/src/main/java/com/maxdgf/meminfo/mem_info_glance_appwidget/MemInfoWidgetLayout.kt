@@ -25,6 +25,8 @@ import androidx.glance.layout.Box
 import androidx.glance.layout.height
 import androidx.glance.layout.size
 import androidx.glance.layout.width
+import androidx.glance.preview.ExperimentalGlancePreviewApi
+import androidx.glance.preview.Preview
 import androidx.glance.semantics.semantics
 import androidx.glance.semantics.testTag
 import androidx.glance.text.FontWeight
@@ -200,4 +202,24 @@ fun MemInfoWidgetLayout(
             progressBackgroundColor = GlanceTheme.colors.secondaryContainer
         )
     }
+}
+
+@OptIn(ExperimentalGlancePreviewApi::class)
+@Preview(
+    widthDp = 350,
+    heightDp = 100
+)
+@Composable
+private fun MemInfoWidgetLayoutPreview() {
+    MemInfoWidgetLayout(
+        androidVersion = "14",
+        sdkVersion = 34,
+        deviceModelName = "Some model",
+        deviceManufacturer = "manufacturer",
+        totalStorageGb = 256.0f,
+        usedStorageGb = 110.5f,
+        totalRamGb = 8.0f,
+        usedRamGb = 5.3f,
+        lowMemoryMode = false
+    )
 }
